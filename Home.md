@@ -5,4 +5,4 @@ This community has the primary focus on providing the anonymous and secure commu
 
 ## Resources
 * [User Guide]
-* [Contributor Guide](https://github.com/batsw/AndroidAnonymityChat/wiki/Contributor-Guidelines)
+* [Contributor Guide](https://github.com/batsw/AndroidAnonymityChat/wiki/Contributor-Guide)
