@@ -10,5 +10,5 @@ This community has the primary focus on providing the anonymous and secure commu
 4. _**Scalability**_ ---> (Having a **SERVERLESS** software architecture, the application and the communication services are **INFINITELY** scalable (you may encounter technical holdbacks  depending on **YOUR INTERNET CONNECTION**))
 
 ## Resources
-* [User Guide]
+* [User Guide](https://github.com/batsw/AndroidAnonymityChat/wiki/User-Guide)
 * [Contributor Guide](https://github.com/batsw/AndroidAnonymityChat/wiki/Contributor-Guide)
