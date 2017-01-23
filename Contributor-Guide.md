@@ -2,4 +2,4 @@ This section is dedicated for introducing the newcommers to our development envi
 
 ## Summary
 * [Development Environment Setup]
-* [ISSUE LABELING Legend](https://github.com/batsw/AndroidAnonymityChat/labels)
+* [ISSUE LABELING Legend](https://github.com/batsw/AndroidAnonymityChat/wiki/Issue-labeling-legend)
