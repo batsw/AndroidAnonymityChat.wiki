@@ -7,3 +7,4 @@ The **issue labeling** system is explained in this page.
 * SUPPORT: (COMMUNITY is requesting techical support) the Bat Software Organization is providing support regarding an issue for the COMMUNITY --- tutorials, documentation, advice - on the Wiki/README or locally on the issue (as comments)
 * TRASK: implementation task/refactoring/project restructuring etc.
 * WONTFIX: an issue labeled with this label means that the matter cannot be resolved, or is already resolved in another way and handled by another issue
+* NEXT_MILESTONE: the task/issue is pushed for the next milestone
