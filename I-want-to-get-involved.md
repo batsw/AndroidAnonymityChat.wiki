@@ -4,6 +4,8 @@ Here you can find our KANBAN board of the project and the state of all the tasks
 
 ## KANBAN lanes
 * User Reports
-* User Reports
-* User Reports
-* User Reports
+* To Do
+* Developer Support
+* In Progress
+* Testing
+* Done
